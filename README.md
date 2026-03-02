@@ -99,7 +99,7 @@ IOI-LXP/
 └─ setup.bat/sh                (가상 환경 & 라이브러리 설치 파일)
 ```
 
-## 🌟 api_test 규칙d
+## 🌟 api_test 규칙
 
 ### config/
 
